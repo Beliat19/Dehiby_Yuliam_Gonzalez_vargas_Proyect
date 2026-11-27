@@ -1,0 +1,22 @@
+.item, .prestamo {
+  border: 1px solid gray;
+  padding: 10px;
+  margin: 10px 0;
+  width: 320px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 320px;
+}
+
+.error { color: red; }
+.pendiente { color: orange; }
+.devuelto { color: green; }
+
+.resumen {
+  margin-top: 20px;
+  font-weight: bold;
+}
